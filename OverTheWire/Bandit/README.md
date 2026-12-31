@@ -41,4 +41,3 @@ Each write-up follows the same structure: **Objective → Reconnaissance → Ana
 | 30 → 31 | Git tags & metadata | [level-30-31](./level-30-31) |
 | 31 → 32 | Force-adding past `.gitignore` | [level-31-32](./level-31-32) |
 | 32 → 33 | Bypassing uppercase shell | [level-32-33](./level-32-33) |
-| 33 (Final) | Completion recap | [level-33-final](./level-33-final) |
